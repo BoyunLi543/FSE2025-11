@@ -1,0 +1,1 @@
+times: 0/1   minimumdepth: 7   minimumgate: 289
